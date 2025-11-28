@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+pandas
+duckdb
+pyarrow
+sqlalchemy
+alembic
+python-multipart
+pydantic
+requests
